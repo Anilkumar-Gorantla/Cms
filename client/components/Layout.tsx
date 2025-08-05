@@ -280,16 +280,16 @@ export function Layout({ children }: LayoutProps) {
               <ul className="space-y-2 text-sm">
                 <li>
                   <a href="mailto:hello@blogcms.com" className="text-muted-foreground hover:text-primary">
-                    hello@blogcms.com
+                    anilkumargorantla@gmail.com
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-muted-foreground hover:text-primary">
+                  <a href="https://x.com/Anilgorantla33" className="text-muted-foreground hover:text-primary">
                     Twitter
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-muted-foreground hover:text-primary">
+                  <a href="https://github.com/Anilkumar-Gorantla" className="text-muted-foreground hover:text-primary">
                     GitHub
                   </a>
                 </li>
@@ -299,7 +299,7 @@ export function Layout({ children }: LayoutProps) {
 
           <div className="mt-12 pt-8 border-t text-center">
             <p className="text-sm text-muted-foreground">
-              © 2024 BlogCMS. All rights reserved.
+              © 2025 BlogCMS. All rights reserved.
             </p>
           </div>
         </div>
